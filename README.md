@@ -1,16 +1,19 @@
-## Hi there 👋
+# Cristian Piuselli
 
-<!--
-**piuselli/piuselli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Operations & Systems Integrity | Founder of IA Conceptus
 
-Here are some ideas to get you started:
+Technical specialist focused on the intersection of system security, data integrity, and Artificial Intelligence. I specialize in auditing LLM behavior and managing high-performance Unix/POSIX environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Technical Core**
+* **AI Assurance:** Red Teaming and stress-testing for Large Language Models (detecting hallucinations and logic failures).
+* **Systems Architecture:** Advanced administration of **Arch Linux** and professional CLI-driven workflows.
+* **Data Fidelity:** Multimodal analysis (Audio/Video) and technical validation of synthetic content.
+* **Infrastructure:** Digital ecosystem diagnostics and troubleshooting for critical operations.
+
+**Research Lab: IA Conceptus**
+I am currently developing **IA Conceptus**, a framework for exploring the boundaries of AI reasoning and high-fidelity multimodal outputs.
+
+---
+> *Simplicity is the soul of efficiency, and integrity is the core of data.*
